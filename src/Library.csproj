@@ -21,4 +21,8 @@
     <None Include="../README.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="MSBuild.StructuredLogger" Version="2.3.285" />
+  </ItemGroup>
+
 </Project>
