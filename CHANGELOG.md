@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Add `BinlogAnalyzer`, `BuildModel` and `BuildReport` to analyze MSBuild binary logs (slow targets, repeated builds, repeated warnings), text and JSON output, and the `binlog-analyzer` command line with `--top`, `--format` and `--max-warnings`.
 - Initial project structure from the factory utility template.
